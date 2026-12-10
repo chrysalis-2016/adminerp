@@ -1,0 +1,24 @@
+:root{color:#302831;background:#f7f7f7}
+::selection{background:#ffd6df;color:#512136}
+a:focus-visible{outline-color:#ed3d65}
+.header,footer{border-color:#ebdfe1}
+.brand-logo{display:block;width:250px;height:auto;max-height:65px;object-fit:contain}
+.intro h1{color:#302831}
+.intro p{color:#7f6d72}
+.section-head p,.card p{color:#8b777d}
+.section-label{color:#9e9295}
+.card{border-color:#ecdedf}
+.card:hover{border-color:#efadbb;box-shadow:0 12px 26px rgba(166,48,87,.09)}
+.icon.travel{color:#b75971;background:#f9eef1}
+.icon.stock{color:#c7785c;background:#fcf1e9}
+.icon.stationery{color:#c99023;background:#fff4dc}
+.icon.toner{color:#9d6984;background:#f5edf3}
+.status.live{background:#eaf8f1;color:#258663}
+.status.limited{background:#fff2e4;color:#ad702a}
+.status.pending{background:#f5eeee;color:#8e8185}
+.open-link{background:#3a3438}
+.open-link:hover{background:#5c474f}
+.repo-link{color:#766d70}
+footer{color:#a59599}
+@media(max-width:760px){.brand-logo{width:205px;max-height:53px}}
+@media(max-width:430px){.brand-logo{width:175px;max-height:45px}}
